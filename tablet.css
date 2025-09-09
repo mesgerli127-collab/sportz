@@ -1,0 +1,272 @@
+.elaqe i {
+  width: 10%;
+  margin: 0;
+  margin-left: 10%;
+  padding-left: 35px;
+}
+
+.ephon {
+  display: none;
+}
+
+.icons {
+  width: 40%;
+}
+
+.nav-links {
+  display: none;
+  flex-direction: column;
+  width: 200px;
+  background-color: aqua;
+  text-align: center;
+  padding: 10px;
+  position: absolute;
+  top: 110px;
+  right: 0;
+}
+
+.nav-links.active {
+  display: flex;
+}
+
+.menu-icon {
+  display: block;
+  margin-left: 65%;
+}
+
+.logo {
+  left: 10%;
+}
+
+.slider-section {
+  height: 60vh;
+  /* Daha kısa bir slider */
+}
+
+.slide::before {
+  background-size: cover;
+  background-position: center;
+}
+
+.overlay1 {
+  width: 80%;
+  /* Tablet için genişliği artırdık */
+  top: 25%;
+  left: 10%;
+}
+
+.overlay1 h2 {
+  font-size: 2rem;
+  /* Başlıkları küçülttük */
+  width: 100%;
+}
+
+.overlay1 a {
+  width: 40%;
+  /* Buton genişliği tablet için ayarlandı */
+  font-size: 1rem;
+}
+
+/* tablet.css */
+.nav-container {
+  bottom: 10px;
+}
+
+.nav-btn {
+  font-size: 1.5rem;
+  padding: 8px 12px;
+}
+
+/* telefon.css */
+.nav-container {
+  bottom: 5px;
+}
+
+.nav-btn {
+  font-size: 1.2rem;
+  padding: 5px 10px;
+}
+
+.slider-section {
+  height: 80vh;
+  /* Tablet için biraz daha yüksek */
+}
+
+.overlay1 {
+  width: 80%;
+  top: 25%;
+  left: 10%;
+  text-align: center;
+  /* Ortaladık */
+}
+
+.overlay1 h2 {
+  font-size: 2.2rem;
+  display: block;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.7);
+  margin: 0 auto;
+}
+
+.overlay1 h2:nth-child(2) {
+  display: none;
+  /* 2. başlığı gizliyoruz */
+}
+
+.overlay1 a {
+  display: inline-block;
+  /* margin-top: 20px; */
+  width: auto;
+  padding: 12px 25px;
+  font-size: 1.1rem;
+  background: red;
+  text-align: center;
+}
+
+.cards-section {
+  flex-direction: column;
+  align-items: center;
+  /* margin-top:1px; */
+}
+
+.card {
+  width: 550px;
+  height: 100px;
+  overflow: hidden;
+}
+
+.card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+.card h3 {
+  font-size: 1.1rem;
+  width: 100%;
+  margin-left: 33%;
+  margin-top: 6%;
+}
+
+.card p {
+  font-size: 0.9rem;
+}
+
+.card a {
+  margin-right: 68%;
+  padding: 4px 10px;
+}
+
+.next-match-box {
+  flex-direction: column;
+  max-width: 90%;
+  padding: 20px;
+}
+
+.next-match-teams {
+  flex-direction: row;
+  /* logolar yan yana */
+  justify-content: center;
+  gap: 15px;
+  width: 100%;
+}
+
+.next-match-teams .team img {
+  width: 45px;
+  height: 45px;
+}
+
+.vs {
+  font-size: 20px;
+  align-self: center;
+}
+
+.match-banner {
+  width: 90%;
+  height: 55vh;
+  /* biraz yüksek */
+}
+
+.banner-content {
+  flex-direction: row;
+  /* alt kısım yan yana */
+  width: 95%;
+  gap: 20px;
+  text-align: center;
+}
+
+.team-info {
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+}
+
+.team-info img {
+  width: 60px;
+  height: 60px;
+}
+
+.i2 p {
+  text-align: center;
+}
+
+.score-box h2 {
+  font-size: 22px;
+}
+
+.skor {
+  width: 70px;
+  height: 45px;
+}
+
+.card7 {
+  min-width: calc(100% / 2);
+}
+
+.news-container8 {
+  grid-template-columns: 1fr;
+}
+
+.card8 {
+  width: 90%;
+  margin: 0 auto;
+}
+
+.match-section {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .team-column {
+    width: 90%;
+    margin-bottom: 20px;
+  }
+
+  .pitch {
+    min-height: 400px;
+  }
+
+  .player {
+    gap: 4px;
+    padding: 4px;
+  }
+
+  .player .avatar {
+    width: 50px;
+    height: 50px;
+  }
+
+  .player .name,
+  .player .pos {
+    font-size: 10px;
+  }
+
+
+
+  .rowon {
+    flex-direction: column;
+  }
+  .video-contenton {
+    width: 90%;
+  }

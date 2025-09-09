@@ -1,0 +1,316 @@
+.elaqe i {
+  width: 15%;
+}
+
+.elaqe {
+  margin-left: 25%;
+}
+
+.ephon {
+  display: none;
+}
+
+.icons {
+  width: 40%;
+}
+
+#mektub {
+  margin-right: 8%;
+}
+
+#telef {
+  margin-right: 9%;
+}
+
+.menu-icon {
+  display: block;
+  margin-left: 90%;
+}
+
+.logo {
+  left: 0;
+}
+
+.nav-links {
+  display: none;
+}
+
+.slider-section {
+  height: 50vh;
+  /* Telefon için daha kısa */
+}
+
+.overlay1 {
+  width: 90%;
+  top: 20%;
+  left: 5%;
+}
+
+.overlay1 h2 {
+  font-size: 1.5rem;
+  width: 100%;
+}
+
+.overlay1 a {
+  width: 60%;
+  font-size: 0.9rem;
+  text-align: center;
+  padding: 8px 12px;
+}
+
+/* tablet.css */
+.nav-container {
+  bottom: 10px;
+}
+
+.nav-btn {
+  font-size: 1.5rem;
+  padding: 8px 12px;
+}
+
+/* telefon.css */
+.nav-container {
+  bottom: 5px;
+}
+
+.nav-btn {
+  font-size: 1.2rem;
+  padding: 5px 10px;
+}
+
+.slider-section {
+  height: 80vh;
+  /* Daha yüksek yaptık */
+}
+
+.overlay1 {
+  width: 90%;
+  top: 25%;
+  left: 5%;
+  text-align: center;
+  /* Ortaladık */
+}
+
+.overlay1 h2 {
+  font-size: 1.8rem;
+  display: block;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.7);
+  margin: 0 auto;
+}
+
+.overlay1 h2:nth-child(2) {
+  display: none;
+  /* 2. başlığı gizliyoruz */
+}
+
+.overlay1 a {
+  display: inline-block;
+  /* margin-top: 20px; */
+  width: auto;
+  padding: 10px 20px;
+  font-size: 1rem;
+  background: red;
+  text-align: center;
+}
+
+.cards-section {
+  flex-direction: column;
+  align-items: center;
+  /* margin-top: 20px; */
+}
+
+.card {
+  width: 450px;
+  height: 100px;
+  overflow: hidden;
+}
+
+.card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.card h3 {
+  font-size: 1rem;
+  width: 100%;
+  margin-left: 33%;
+  margin-top: 4%;
+}
+
+.card p {
+  font-size: 0.7rem;
+}
+
+.card a {
+  margin-right: 60%;
+  padding: 4px 10px;
+}
+
+.next-match-box {
+  flex-direction: column;
+  max-width: 95%;
+  padding: 15px;
+}
+
+.next-match-text {
+  width: 100%;
+  margin-bottom: 15px;
+}
+
+#countdown {
+  font-size: 26px;
+  /* masaüstü fontuna yakın */
+}
+
+.next-match-teams {
+  flex-direction: row;
+  /* logolar ve isimler yan yana */
+  justify-content: center;
+  gap: 10px;
+  margin: 0 auto;
+}
+
+.next-match-teams .team img {
+  width: 40px;
+  height: 40px;
+}
+
+.vs {
+  font-size: 18px;
+  align-self: center;
+  margin-bottom: 11%;
+}
+
+.match-banner {
+  width: 95%;
+  height: 50vh;
+  /* biraz yüksek */
+}
+
+.banner-content {
+  flex-direction: column;
+  /* alt kısmı ortalamak için */
+  width: 100%;
+  gap: 15px;
+  text-align: center;
+}
+
+.team-info {
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+}
+
+.team-info img {
+  width: 50px;
+  height: 50px;
+}
+
+.i2 p {
+  text-align: center;
+}
+
+.score-box h2 {
+  font-size: 20px;
+}
+
+.skor {
+  width: 60px;
+  height: 40px;
+}
+
+
+.latest-matches {
+  width: 95%;
+}
+
+.match-box {
+  flex-direction: row;
+  /* satır düzeni */
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+}
+
+.team1 {
+  flex-direction: row;
+  /* logo + yazılar yan yana */
+  align-items: center;
+  gap: 6px;
+}
+
+.team1 img {
+  width: 28px;
+  height: 28px;
+}
+
+.team1 .info1 {
+  font-size: 12px;
+}
+
+.score-wrapper {
+  margin: 0 6px;
+}
+
+.score {
+  font-size: 14px;
+  padding: 4px 10px;
+}
+
+.arrow {
+  font-size: 14px;
+}
+
+.match-extra p {
+  font-size: 12px;
+  padding: 8px;
+}
+
+.card7 {
+  min-width: 100%;
+}
+
+.hero7 {
+  height: 120vh;
+}
+
+.news-container8 {
+  grid-template-columns: 1fr;
+}
+
+.match-section {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .team-column {
+    width: 90%;
+    margin-bottom: 20px;
+  }
+
+  .pitch {
+    min-height: 400px;
+  }
+
+  .player {
+    gap: 4px;
+    padding: 4px;
+  }
+
+  .player .avatar {
+    width: 50px;
+    height: 50px;
+  }
+
+  .player .name,
+  .player .pos {
+    font-size: 10px;
+  }
+    .rowon {
+    flex-direction: column;
+  }
+  .video-contenton {
+    width: 95%;
+  }

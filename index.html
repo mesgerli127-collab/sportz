@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.css" />
+  <script src="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.js"></script>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" media="only screen and (min-width: 501px) and (max-width: 768px)" href="tablet.css">
+  <link rel="stylesheet" media="only screen and (max-width: 500px)" href="telefon.css">
+  <title>JS Imtahan</title>
+</head>
+<body>
+<!-- yuxari hiise -->
+  <div class="top">
+    <div class="icons">
+      <a href="https://www.facebook.com/?locale=tr_TR"><i class="fa-brands fa-facebook-f"></i></a>
+      <a href="https://www.instagram.com/"><i class="fa-brands fa-instagram"></i></a>
+      <a href="https://x.com/"><i class="fa-brands fa-twitter"></i></a>
+      <a href="https://apps.apple.com/us/app/instagram/id389801252"><i class="fa-brands fa-linkedin-in"></i></a>
+    </div>
+    <div class="elaqe">
+      <a href="https://mail.google.com/mail/u/0/?tab=rm&ogbl"><i id="mektub" class="fa-solid fa-envelope"></i></a>
+      <a class="ephon" href="https://mail.google.com/mail/u/0/?tab=rm&ogbl">youremail@domain.com</a>
+      <a
+        href="https://www.azercell.com/az/personal/plans-and-services/services-and-options/0-balance-options/call-me.html"><i
+          id="telef" class="fa-solid fa-phone"></i></a>
+      <a class="ephon"
+        href="https://www.azercell.com/az/personal/plans-and-services/services-and-options/0-balance-options/call-me.html">+1
+        232 3532 321</a>
+    </div>
+  </div>
+
+  <header class="header">
+    <nav>
+      <div>
+        <img class="logo" src="./img/logo.png" alt="logo">
+      </div>
+
+      <!-- Hamburger -->
+      <div class="menu-icon" id="menuIcon">
+        <i class="fa-solid fa-bars"></i>
+      </div>
+      <ul class="nav-links" id="nacLinks">
+        <li class="dropdown">
+          <a href="#" style="color: red;">HOME <i style="font-size: 10px; color: red;"
+              class="fa-solid fa-chevron-down"></i></a>
+          <ul class="dropdown-menu">
+            <li><a href="#">football1</a></li>
+            <li><a href="#">football3</a></li>
+            <li><a href="#">football3</a></li>
+            <li>
+              <a href="#">footbal44</a>
+              <ul class="dropdrop">
+                <li><a href="#">menu 1</a></li>
+                <li><a href="#">menu 1</a></li>
+                <li><a href="#">menu 1</a></li>
+              </ul>
+            </li>
+          </ul>
+        </li>
+
+        <li class="dropdown">
+          <a href="#">NEWS <i style="font-size: 10px;" class="fa-solid fa-chevron-down"></i></a>
+          <ul class="dropdown-menu">
+            <li><a href="#">Sub News 1</a></li>
+            <li><a href="#">Sub News 2</a></li>
+            <li><a href="#">Sub News 3</a></li>
+          </ul>
+        </li>
+
+        <li><a href="#">MATCHES</a></li>
+        <li><a href="./team.html" target="_blank">TEAM</a></li>
+        <li><a href="#">ABOUT</a></li>
+        <li><a href="#">CONTACT</a></li>
+      </ul>
+    </nav>
+
+  </header>
+
+  <!-- Sidebar -->
+  <div class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+      <img src="./img/logo.png" alt="logo" class="sidebar-logo">
+      <i class="fa-solid fa-x close-btn" id="closeBtn"></i>
+    </div>
+
+    <ul class="sidebar-links">
+      <li class="has-submenu">
+        <a href="#">Home <i class="fa-solid fa-chevron-down arrow"></i></a>
+        <ul class="submenu">
+          <li><a href="#">Menu One</a></li>
+          <li><a href="#">Menu Two</a></li>
+          <li><a href="#">Menu Three</a></li>
+          <li class="has-submenu">
+            <a href="#">Sub Menu <i class="fa-solid fa-chevron-down arrow"></i></a>
+            <ul class="submenu">
+              <li><a href="#">Menu One</a></li>
+              <li><a href="#">Menu Two</a></li>
+              <li><a href="#">Menu Three</a></li>
+            </ul>
+          </li>
+        </ul>
+      </li>
+
+      <li class="has-submenu">
+        <a href="#">News <i class="fa-solid fa-chevron-down arrow"></i></a>
+        <ul class="submenu">
+          <li><a href="#">Sub News 1</a></li>
+          <li><a href="#">Sub News 2</a></li>
+        </ul>
+      </li>
+
+      <li><a href="#">Matches</a></li>
+      <li><a href="#">Team</a></li>
+      <li><a href="#">About</a></li>
+    </ul>
+
+
+  </div>
+
+  <!-- Overlay -->
+  <div class="overlay" id="overlay"></div>
+
+
+
+<!-- slider section -->
+  <section class="slider-section">
+    <div class="slides" id="slides">
+
+      <div class="slide">
+        <div class="overlay2"></div>
+        <div class="overlay1">
+          <h2>Ronaldo's Teamate</h2>
+          <h2>Diogo Jota</h2>
+          <a href="#">READ MORE</a>
+        </div>
+      </div>
+
+      <div class="slide">
+        <div class="overlay2"></div>
+        <div class="overlay1">
+          <h2>Football-enhancing</h2>
+          <h2>Paul Pogba</h2>
+          <a href="#">READ MORE</a>
+        </div>
+      </div>
+
+      <div class="slide">
+        <div class="overlay2"></div>
+        <div class="overlay1">
+          <h2>Russia's World Cup</h2>
+          <h2>Championship</h2>
+          <a href="#">READ MORE</a>
+        </div>
+      </div>
+
+      <div class="slide">
+        <div class="overlay2"></div>
+        <div class="overlay1">
+          <h2>Natnlslauge winner</h2>
+          <h2>C.Ronaldo</h2>
+          <a href="#">READ MORE</a>
+        </div>
+      </div>
+
+
+      <div class="slide">
+        <div class="overlay2"></div>
+        <div class="overlay1">
+          <h2>1998 World Cup</h2>
+          <h2>Winner Zidane</h2>
+          <a href="#">READ MORE</a>
+        </div>
+      </div>
+    </div>
+
+
+    <div class="nav-container">
+      <button class="nav-btn prev" onclick="prevSlide()">&#10094;</button>
+      <button class="nav-btn next" onclick="nextSlide()">&#10095;</button>
+    </div>
+  </section>
+
+
+<!-- card section -->
+  <section class="cards-section">
+    <div class="card">
+      <img src="./img/dinho.jpg" alt="Match 1">
+      <div class="card-overlay">
+        <h3>Brazil’s Fifth World Triumph</h3>
+        <p>Ronaldo scored twice, Brazil defeated Germany, securing their fifth World Cup crown with unforgettable magic.
+        </p>
+        <a href="#">READ MORE</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="./img/wcgoat.jpg" alt="Match 2">
+      <div class="card-overlay">
+        <h3>Portugal’s Nations League Victory</h3>
+        <p>Ronaldo inspired Portugal, defeating Netherlands in Porto, lifting the first Nations League trophy proudly.
+        </p>
+        <a href="#">READ MORE</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="./img/zidane-world-cup.jpg" alt="Match 3">
+      <div class="card-overlay">
+        <h3>France’s First World Glory</h3>
+        <p>Zidane’s two goals crushed Brazil, France triumphed 3-0 in Paris, winning their historic first crown.</p>
+        <a href="#">READ MORE</a>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="match-section1">
+    <!-- ÜST KISIM -->
+    <div class="next-match-box">
+      <div class="next-match-text">
+        <h4 class="nex">Next match</h4>
+        <div class="sot" id="countdown">00 weeks 00 days 00 hr 00 min 00 sec</div>
+      </div>
+
+      <div class="next-match-teams">
+        <div class="team">
+          <img src="./img/lever.jpg" alt="Sea Hawks">
+          <span>Leverkusen</span>
+        </div>
+        <span class="vs">VS</span>
+        <div class="team">
+          <img src="./img/frank.jpg" alt="Patriots">
+          <span>Frankfurt</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ALT KISIM -->
+    <div class="match-banner">
+      <div class="overlay5">
+        <div class="banner-content">
+          <div class="team-info">
+            <img src="./img/mancity.jpg" alt="Sea Hawks">
+            <div class="i1">
+              <h3>Man City</h3>
+              <p>ENGLAND</p>
+            </div>
+          </div>
+          <div class="score-box">
+            <p><strong>PREMIER LEAGUE — ROUND 10</strong></p>
+            <div class="skor">
+              <h2>1 <span id="colon">:</span> 4</h2>
+            </div>
+            <span><strong>10 SEPTEMBER / 22:30 AM</strong></span>
+          </div>
+          <div class="team-info">
+            <img src="./img/Chelsea_FC.jpg" alt="Steelers">
+            <div class="i2">
+              <h3>Chelsea</h3>
+              <p>LONDON</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="latest-matches">
+      <h2 style="margin-bottom: 30px; font-size: 18px; font-weight: 800; margin-left: 0.5%;" class="las">Latest Matches
+      </h2>
+
+      <div class="match-wrapper">
+        <div class="match-box">
+          <div class="team1">
+            <img src="./img/realmadrid.jpg" alt="">
+            <div class="info1">
+              <span>Real Madrid</span>
+              <span>SPAIN</span>
+            </div>
+          </div>
+
+          <div class="score-wrapper">
+            <span class="score">4 : 1</span>
+            <i style="margin-right: 5%;" class="fa-solid fa-chevron-down arrow"></i>
+          </div>
+
+          <div class="team1">
+            <div class="info1">
+              <span>Barcelona FC9</span>
+              <span>SPAIN</span>
+            </div>
+            <img src="./img/Barcelona,jpg.png" alt="">
+          </div>
+
+          <div class="match-extra">
+            <p>Real Madrid-Barcelona oyununun bitmesine 20 deqiqe qaldi!</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="match-wrapper">
+        <div class="match-box">
+          <div class="team1">
+            <img src="./img/besiktas-new-logo (5).jpg" alt="">
+            <div class="info1">
+              <span>Besiktas</span>
+              <span>TURKEY</span>
+            </div>
+          </div>
+
+          <div class="score-wrapper">
+            <span class="score">3 : 2</span>
+            <i style="margin-right: 5%;" class="fa-solid fa-chevron-down arrow"></i>
+          </div>
+
+          <div class="team1">
+            <div class="info1">
+              <span>Fenerbahçe</span>
+              <span>TURKEY</span>
+            </div>
+            <img src="./img/Fenerbahçe,jpg.png" alt="">
+          </div>
+
+          <div class="match-extra">
+            <p>Besiktas-Fenerbahce oyununun bitmesine 35 deqiqe qaldi!</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="match-wrapper">
+        <div class="match-box">
+          <div class="team1">
+            <img src="./img/buyer.jpg" alt="">
+            <div class="info1">
+              <span>Bayern</span>
+              <span>GERMANY</span>
+            </div>
+          </div>
+
+          <div class="score-wrapper">
+            <span class="score">1 : 0</span>
+            <i style="margin-right: 5%;" class="fa-solid fa-chevron-down arrow"></i>
+          </div>
+
+          <div class="team1">
+            <div class="info1">
+              <span>Inter Milan Fc</span>
+              <span>ITALY</span>
+            </div>
+            <img src="./img/FC_Inter.jpg" alt="">
+          </div>
+
+          <div class="match-extra">
+            <p>Bayern-Inter oyununun bitmesine 15 deqiqe qaldi!</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+<!-- carsel section -->
+  <section class="hero7">
+    <div class="overlay7"></div>
+    <div class="content7">
+      <h1>More Game Highlights</h1>
+      <div class="carousel7">
+        <div class="carousel-track7">
+          <div class="card7">
+            <div class="card-labels7">
+              <span style="background-color: blue;" class="tournament7">Championship leauge 2018</span>
+              <span class="like7"><i class="fa-solid fa-heart"></i></span>
+            </div>
+            <img src="./img/mom1.jpg" alt="Card 1">
+            <div class="card-content7">
+              <h1>2018 Champions Leauge</h1>
+              <p>"Real Madrid conquered Europe, Ronaldo shined, unforgettable final glory in Kyiv.".</p>
+              <div class="date-line">May 20, 2018</div>
+              <a href="https://www.youtube.com/watch?v=GrsEAvRerTg" target="_blank" class="watch-btn7">Watch Match</a>
+            </div>
+          </div>
+          <div class="card7">
+            <div class="card-labels7">
+              <span class="tournament7">World Cup 2018</span>
+              <span class="like7"><i class="fa-solid fa-heart"></i></span>
+            </div>
+            <img src="img/mom2.jpg" alt="Card 1">
+            <div class="card-content7">
+              <h1>2018 World Cup</h1>
+              <p>"France triumphed in Moscow, young stars shone, unforgettable moments inspired the world.".</p>
+              <div class="date-line">June 1, 2018</div>
+              <a href="https://www.youtube.com/watch?v=GrsEAvRerTg" target="_blank" class="watch-btn7">Watch Match</a>
+            </div>
+          </div>
+          <div class="card7">
+            <div class="card-labels7">
+              <span style="background-color: gold;" class="tournament7">Champions Leauge 2008</span>
+              <span class="like7"><i class="fa-solid fa-heart"></i></span>
+            </div>
+            <img src="img/mom3.jpg" alt="Card 1">
+            <div class="card-content7">
+              <h1>2008 Champions Leauge</h1>
+              <p>"Manchester United lifted trophy, Ronaldo scored, Chelsea missed penalty, rain-soaked drama."</p>
+              <div class="date-line">September 20, 2008</div>
+              <a href="https://www.youtube.com/watch?v=GrsEAvRerTg" target="_blank" class="watch-btn7">Watch Match</a>
+            </div>
+          </div>
+          <div class="card7">
+            <div class="card-labels7">
+              <span style="background-color: green;" class="tournament7">Euro 2016</span>
+              <span class="like7"><i class="fa-solid fa-heart"></i></span>
+            </div>
+            <img src="./img/2016euro.jpg" alt="Card 1">
+            <div class="card-content7">
+              <h1>2016 UEFA Euro</h1>
+              <p>"Portugal stunned France in Paris, Éder’s goal delivered first historic European triumph."</p>
+              <div class="date-line">May 20, 2016</div>
+              <a href="https://www.youtube.com/watch?v=GrsEAvRerTg" target="_blank" class="watch-btn7">Watch Match</a>
+            </div>
+          </div>
+          <div class="card7">
+            <div class="card-labels7">
+              <span style="background-color: blue;" class="tournament7">2016 Champions Leauge</span>
+              <span class="like7"><i class="fa-solid fa-heart"></i></span>
+            </div>
+            <img src="./img/2016.jpg" alt="Card 1">
+            <div class="card-content7">
+              <h1>2016 Champions Leauge</h1>
+              <p>"Real Madrid defeated Atlético, penalties decided destiny, eleventh European crown secured gloriously."
+              </p>
+              <div class="date-line">Aprel 20, 2016</div>
+              <a href="https://www.youtube.com/watch?v=GrsEAvRerTg" target="_blank" class="watch-btn7">Watch Match</a>
+            </div>
+          </div>
+          <div class="card7">
+            <div class="card-labels7">
+              <span style="background-color: blueviolet;" class="tournament7">Champions Leauge 2017</span>
+              <span class="like7"><i class="fa-solid fa-heart"></i></span>
+            </div>
+            <img src="./img/2017.jpg" alt="Card 1">
+            <div class="card-content7">
+              <h1>2017 Champions Leauge</h1>
+              <p>"Ronaldo scored twice, Real dominated Juventus, twelfth Champions League title claimed proudly."</p>
+              <div class="date-line">December 22, 2017</div>
+              <a href="https://www.youtube.com/watch?v=GrsEAvRerTg" target="_blank" class="watch-btn7">Watch Match</a>
+            </div>
+          </div>
+          <div class="card7">
+            <div class="card-labels7">
+              <span style="background-color: gold;" class="tournament7">World Cup 2014</span>
+              <span class="like7"><i class="fa-solid fa-heart"></i></span>
+            </div>
+            <img src="./img/2014.jpg" alt="Card 1">
+            <div class="card-content7">
+              <h1>World Cup Championship</h1>
+              <p>"Germany triumphed in Brazil, Götze’s goal defeated Argentina, unforgettable Maracanã final night."</p>
+              <div class="date-line">March 11, 2014</div>
+              <a href="https://www.youtube.com/watch?v=GrsEAvRerTg" target="_blank" class="watch-btn7">Watch Match</a>
+            </div>
+          </div>
+          <div class="card7">
+            <div class="card-labels7">
+              <span style="background-color: grey;" class="tournament7">2002 Champions Leauge</span>
+              <span class="like7"><i class="fa-solid fa-heart"></i></span>
+            </div>
+            <img src="./img/2002.jpg" alt="Card 1">
+            <div class="card-content7">
+              <h1>2002 Champions Leauge</h1>
+              <p>"Zidane’s stunning volley, Real Madrid conquered Bayer Leverkusen, ninth European glory achieved."</p>
+              <div class="date-line">Octeber 2, 2002</div>
+              <a href="https://www.youtube.com/watch?v=GrsEAvRerTg" target="_blank" class="watch-btn7">Watch Match</a>
+            </div>
+          </div>
+          <div class="card7">
+            <div class="card-labels7">
+              <span style="background-color: orange;" class="tournament7">2012 UEFA Euro</span>
+              <span class="like7"><i class="fa-solid fa-heart"></i></span>
+            </div>
+            <img src="./img/2012.jpg" alt="Card 1">
+            <div class="card-content7">
+              <h1>2012 UEFA Euro</h1>
+              <p>"Spain crushed Italy 4-0, tiki-taka brilliance delivered consecutive European championship glory."</p>
+              <div class="date-line">July 3, 2012</div>
+              <a href="https://www.youtube.com/watch?v=GrsEAvRerTg" target="_blank" class="watch-btn7">Watch Match</a>
+            </div>
+          </div>
+          <div class="card7">
+            <div class="card-labels7">
+              <span style="background-color: darkblue;" class="tournament7">World Cup 2006</span>
+              <span class="like7"><i class="fa-solid fa-heart"></i></span>
+            </div>
+            <img src="./img/2006.jpg" alt="Card 1">
+            <div class="card-content7">
+              <h1>World Cup 2006</h1>
+              <p>"Italy defeated France, penalties crowned champions, Cannavaro lifted trophy with immense pride."</p>
+              <div class="date-line">September 24, 2006</div>
+              <a href="https://www.youtube.com/watch?v=GrsEAvRerTg" target="_blank" class="watch-btn7">Watch Match</a>
+            </div>
+          </div>
+          <div class="card7">
+            <div class="card-labels7">
+              <span class="tournament7">1999 Champions Leauge</span>
+              <span class="like7"><i class="fa-solid fa-heart"></i></span>
+            </div>
+            <img src="./img/1999.jpg" alt="Card 1">
+            <div class="card-content7">
+              <h1>1999 Champions Leauge</h1>
+              <p>"Manchester United stunned Bayern, two late goals in stoppage time sealed treble."</p>
+              <div class="date-line">May 1, 1999</div>
+              <a href="https://www.youtube.com/watch?v=GrsEAvRerTg" target="_blank" class="watch-btn7">Watch Match</a>
+            </div>
+          </div>
+          <div class="card7">
+            <div class="card-labels7">
+              <span style="background-color: black;" class="tournament7">2003 Champions Leauge</span>
+              <span class="like7"><i class="fa-solid fa-heart"></i></span>
+            </div>
+            <img src="./img/2003.jpg" alt="Card 1">
+            <div class="card-content7">
+              <h1>2003 Champions Leauge</h1>
+              <p>"Milan defeated Juventus on penalties, defensive battle ended with Italian champions crowned."</p>
+              <div class="date-line">September 21, 2003</div>
+              <a href="https://www.youtube.com/watch?v=GrsEAvRerTg" target="_blank" class="watch-btn7">Watch Match</a>
+            </div>
+          </div>
+          <div class="card7">
+            <div class="card-labels7">
+              <span style="background-color: darkblue;" class="tournament7">World Cup 1998</span>
+              <span class="like7"><i class="fa-solid fa-heart"></i></span>
+            </div>
+            <img src="./img/1998.jpg" alt="Card 1">
+            <div class="card-content7">
+              <h1>1998 World Cup</h1>
+              <p>"France defeated Brazil 3-0, Zidane scored twice, nation celebrated first historic triumph."</p>
+              <div class="date-line">Aprel 7, 1998</div>
+              <a href="https://www.youtube.com/watch?v=GrsEAvRerTg" target="_blank" class="watch-btn7">Watch Match</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+      <div class="buttons7">
+        <button class="carousel-btn7 prev7" disabled><i class="fa-solid fa-chevron-left"></i></button>
+        <button class="carousel-btn7 next7"><i class="fa-solid fa-chevron-right"></i></button>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- cardlar -->
+  <section class="section8">
+    <h2 class="title8">Latest News</h2>
+    <div class="news-container8">
+      <!-- Card 1 -->
+      <div class="card8">
+        <img src="./img/2016.jpg" alt="News">
+        <div class="card-content8">
+          <h3>RealMad vs Striker Who Will Win?</h3>
+          <div class="meta8">By COLORLIB • Sep 25, 2018</div>
+          <p class="text8">
+            Lorem ipsum dolor sit amet, consectetur adipisicing elit. consectetur adipisicing elit. consectetur
+            adipisicing elit.
+            <span class="more-text8" style="display:none;">Fugiat beatae doloremque, ex corrupti perspiciatis.</span>
+          </p>
+          <span class="read-more8">Read More</span>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="card8">
+        <img src="./img/2016euro.jpg" alt="News">
+        <div class="card-content8">
+          <h3>RealMad vs Striker Who Will Win?</h3>
+          <div class="meta8">By COLORLIB • Sep 25, 2018</div>
+          <p class="text8">
+            Lorem ipsum dolor sit amet, consectetur adipisicing elit. consectetur adipisicing elit. consectetur
+            adipisicing elit.
+            <span class="more-text8" style="display:none;">Fugiat beatae doloremque, ex corrupti perspiciatis.</span>
+          </p>
+          <span class="read-more8">Read More</span>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="card8">
+        <img src="./img/2002.jpg" alt="News">
+        <div class="card-content8">
+          <h3>RealMad vs Striker Who Will Win?</h3>
+          <div class="meta8">By COLORLIB • Sep 25, 2018</div>
+          <p class="text8">
+            Lorem ipsum dolor sit amet, consectetur adipisicing elit. consectetur adipisicing elit. consectetur
+            adipisicing elit.
+            <span class="more-text8" style="display:none;">Fugiat beatae doloremque, ex corrupti perspiciatis.</span>
+          </p>
+          <span class="read-more8">Read More</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <div class="container1">
+    <header class="huy">
+      <h1>Teams</h1>
+    </header>
+
+    <div style="margin-bottom:10px;">
+      Formation:
+      <select style="background-color: rgb(220, 220, 220); border: 2px solid black;" id="formation-select">
+        <option value="433">4-3-3</option>
+        <option value="442">4-4-2</option>
+        <option value="451">4-5-1</option>
+        <option value="424">4-2-4</option>
+      </select>
+      <input type="text" id="fav-input" placeholder="Favori oyuncuvu elave et"
+        style="margin-left:10px; padding:4px 6px; background-color: rgb(228, 228, 228); border: 2px solid black;">
+      <button id="add-fav-btn"
+        style="border-radius: 7px; border: 2px solid black; background-color: rgb(66, 0, 249); color: white; padding: 5px 20px;">Seç</button>
+    </div>
+
+    <section class="match-section">
+      <div class="team-column">
+        <div class="team-title">Real Madrid</div>
+        <div class="pitch" id="team1"></div>
+      </div>
+      <div class="team-column">
+        <div class="team-title">Barcelona</div>
+        <div class="pitch" id="team2"></div>
+      </div>
+    </section>
+
+    <div class="feedback-panel">
+      <input id="fan-input" type="text" placeholder="Kamandalar haqqindaki fikirlerinizi yazin..." />
+      <button id="send-btn">Gönder</button>
+    </div>
+    <div class="posts" id="posts"></div>
+  </div>
+
+  <div class="tooltip" id="tooltip"></div>
+
+
+  <footer class="footeron">
+    <div class="containeron">
+      <div class="rowon">
+
+        <!-- Quick Menu -->
+        <div class="footer-colon">
+          <h4 class="footer-titleon">Quick Menu</h4>
+          <ul class="footer-liston">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Max</a></li>
+            <li><a href="#">Neos</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Gallery</a></li>
+          </ul>
+        </div>
+
+        <!-- Follow Us -->
+        <div class="footer-colon">
+          <h4 class="footer-titleon">Follow Us</h4>
+          <div class="social-linkson">
+            <a href="https://www.facebook.com/?locale=tr_TR"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://x.com/"><i class="fab fa-twitter"></i></a>
+            <a href="https://www.instagram.com/"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.youtube.com/"><i class="fab fa-linkedin-in"></i></a>
+            <p style="margin-top: 5%;">2010 FIFA World Cup – South Africa
+              The 2010 FIFA World Cup in South Africa was historic, marking the tournament’s first appearance on African
+              soil. Vibrant vuvuzelas filled the stadiums with unforgettable sound, while fans across the globe
+              witnessed moments of pure drama. Spain, led by their golden generation, played with precision, patience,
+              and unrivaled passing</p>
+          </div>
+        </div>
+
+        <!-- Latest News -->
+        <div class="footer-colon">
+          <h4 class="footer-titleon">Latest News</h4>
+          <ul class="footer-liston img-liston">
+            <li>
+              <img src="./img/2003.jpg" alt="news">
+              <a href="#">2010 FIFA World Cup – South Africa</a>
+            </li>
+            <li>
+              <img src="./img/2002.jpg" alt="news">
+              <a href="#">2014 FIFA World Cup – South Africa</a>
+            </li>
+            <li>
+              <img src="./img/2016.jpg" alt="news">
+              <a href="#">2018 FIFA World Cup – South Africa</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Video -->
+        <div class="footer-colon">
+          <h4 class="footer-titleon">Watch</h4>
+          <div class="video-previewon">
+            <img src="./img/sus.jpg" alt="Video Preview">
+            <button class="play-btnon"><i class="fas fa-play"></i></button>
+          </div>
+        </div>
+
+        <!-- Subscribe -->
+        <div class="footer-colon">
+          <h4 class="footer-titleon">Subscribe Newsletter</h4>
+          <p class="desc-on">En son haberleri ve güncellemeleri almak için abone olun.</p>
+          <div class="subscribeon">
+            <input type="email" id="emailon" placeholder="Enter Email">
+            <button id="sendon">Send</button>
+          </div>
+        </div>
+
+        <!-- About Sports -->
+        <div class="footer-colon">
+          <h4 class="footer-titleon">About Sports</h4>
+          <p class="desc-on">
+            Spor dünyasındaki en güncel gelişmeleri takip edin. Futbol, basketbol ve daha fazlası hakkında haberler
+            burada.
+          </p>
+        </div>
+
+      </div>
+    </div>
+    <p class="footer-bottomon">© 2025 On Color Libya</p>
+  </footer>
+
+  <!-- Video Modal -->
+  <div class="video-modalon" id="videoModalon">
+    <div class="video-contenton">
+      <span class="close-btnon" id="closeVideoon">&times;</span>
+      <video controls>
+        <source src="./video/istockphoto-1442440732-640_adpp_is.mp4" type="video/mp4">
+        Tarayıcınız video etiketini desteklemiyor.
+      </video>
+    </div>
+  </div>
+
+
+  <script src="app.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,1424 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  list-style: none;
+  text-decoration: none;
+}
+
+.top *:hover {
+  color: #333;
+}
+
+.top * {
+  transition: 0.5s;
+}
+
+.top {
+  width: 100%;
+  height: 4.5em;
+  background-color: rgb(255, 255, 255);
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  /* border: 3px solid red; */
+}
+
+.top i {
+  color: gray;
+  margin-left: 15px;
+}
+
+.ephon {
+  color: gray;
+}
+
+.header {
+  /* width: 100%; */
+  /* height: 3.9rem; */
+  padding: 18px 20px;
+  color: white;
+  background-color: black;
+}
+
+.logo {
+  position: absolute;
+  left: 16.5%;
+  top: 6.7%;
+  z-index: 30;
+}
+
+nav {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.nav-links {
+  display: flex;
+  gap: 10px;
+}
+
+.nav-links li {
+  display: inline;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+  padding: 15px 20px;
+}
+
+.menu-icon {
+  font-size: 24px;
+  cursor: pointer;
+  display: none;
+}
+
+/* Sidebar başlangıçta gizli */
+.sidebar {
+  position: fixed;
+  top: 0;
+  right: -300px;
+  /* gizlenmiş */
+  width: 300px;
+  height: 100%;
+  background: #fff;
+  box-shadow: -2px 0 5px rgba(0, 0, 0, 0.2);
+  transition: right 0.3s ease-in-out;
+  z-index: 2000;
+  padding: 20px;
+}
+
+.sidebar.active {
+  right: 0;
+}
+
+.sidebar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.sidebar-logo {
+  width: 70px;
+}
+
+.close-btn {
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.sidebar-links {
+  list-style: none;
+  margin-top: 40px;
+  padding: 0;
+}
+
+.sidebar-links li {
+  margin: 15px 0;
+}
+
+.sidebar-links a {
+  text-decoration: none;
+  color: #333;
+  font-size: 18px;
+}
+
+/* Overlay */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.3s ease-in-out;
+  z-index: 1000;
+}
+
+.overlay.active {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* Dropdown menü gizli */
+.dropdown-menu {
+  position: absolute;
+  top: 190px;
+  left: 0;
+  background: #fff;
+  min-width: 180px;
+  display: none;
+  flex-direction: column;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+  /* border-radius: 5px; */
+  z-index: 1000;
+  opacity: 0;
+  transform: translateY(10px);
+  transition: all 0.3s ease-in-out;
+}
+
+/* Hover olunca açılsın */
+.dropdown:hover .dropdown-menu {
+  display: flex;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.dropdown-menu::before {
+  content: "";
+  position: absolute;
+  top: -12px;
+  /* menünün üstünde */
+  left: 20px;
+  /* menüde nerede gözüksün */
+  width: 25px;
+  height: 15px;
+  background: #fff;
+  clip-path: polygon(23% 0, 32% 14%, 100% 13%, 100% 100%, 0 100%, 0 15%, 14% 15%);
+}
+
+.dropdrop {
+  position: absolute;
+  left: 101%;
+  top: 130px;
+  background: #fff;
+  min-width: 160px;
+  display: none;
+  flex-direction: column;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+  /* border-radius: 5px; */
+  opacity: 0;
+  transform: translateY(10px);
+  transition: all 0.3s ease-in-out;
+}
+
+.dropdown-menu li:hover .dropdrop {
+  display: flex;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Dropdown menü */
+.dropdown-menu {
+  position: absolute;
+  top: 40px;
+  left: 10px;
+  background: #fff;
+  min-width: 180px;
+  display: block;
+  flex-direction: column;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+  /* border-radius: 6px; */
+  z-index: 1000;
+  opacity: 0;
+  transform: translateY(15px);
+  visibility: hidden;
+  transition: all 0.3s ease;
+
+}
+
+.dropdown:hover .dropdown-menu {
+  opacity: 1;
+  transform: translateY(0);
+  visibility: visible;
+}
+
+/* Menü linkleri */
+.dropdown-menu a {
+  display: block;
+  padding: 10px 15px;
+  color: #333;
+  /* Yazı rengi siyah yapıldı */
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.dropdown-menu a:hover {
+  background: #f5f5f5;
+}
+
+/* Üçgen çıkıntı */
+.dropdown-menu::before {
+  content: "";
+  position: absolute;
+  top: -6px;
+  /* menünün biraz üstüne */
+  left: 25px;
+  /* sola göre konum */
+  width: 12px;
+  height: 12px;
+  background: #fff;
+  transform: rotate(45deg);
+  /* kareyi çevir, üçgen gibi dursun */
+  box-shadow: -2px -2px 5px rgba(0, 0, 0, 0.05);
+}
+
+/* Submenu kapalı */
+.submenu {
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  transition: all 0.3s ease;
+  padding-left: 15px;
+}
+
+/* Açıkken */
+.submenu.open {
+  max-height: 500px;
+  /* yeterince büyük değer */
+  opacity: 1;
+}
+
+/* Arrow icon */
+.arrow {
+  font-size: 12px;
+  margin-left: 8px;
+  transition: transform 0.3s ease;
+  padding: 5px;
+  border-radius: 50%;
+}
+
+/* Ok tıklandığında döner */
+.arrow.rotate {
+  transform: rotate(180deg);
+}
+
+/* Hover gölge efekti */
+.arrow:hover {
+  background: rgba(0, 0, 0, 0.05);
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+}
+
+.sidebar-links * {
+  transition: 0.5s;
+}
+
+.nav-links *:hover {
+  transition: 0.5s;
+}
+
+.sidebar-links *:hover {
+  color: red;
+}
+
+.nav-links *:hover {
+  color: red;
+}
+
+.slider-section {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+
+}
+
+.slides {
+  width: 100%;
+  background-attachment: fixed;
+  display: flex;
+  height: 100%;
+  transition: transform 0.6s ease-in-out;
+}
+
+.slide {
+  min-width: 100%;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+  /* border: 3px solid red; */
+}
+
+.slide::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  /* scroll ile hareket */
+  z-index: 0;
+}
+
+/* Her slayta farklı resim */
+.slide:nth-child(1)::before {
+  background-image: url('./img/jota.jpg');
+}
+
+.slide:nth-child(2)::before {
+  background-image: url('./img/pogba.jpg');
+}
+
+.slide:nth-child(3)::before {
+  background-image: url('./img/wc.jpg');
+}
+
+.slide:nth-child(4)::before {
+  background-image: url('./img/bbc.jpg');
+}
+
+.slide:nth-child(5)::before {
+  background-image: url('./img/1998.jpg');
+}
+
+/* Siyah perde */
+.overlay2 {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  /* Burada koyuluk oranını artırabilirsin */
+  z-index: 1;
+}
+
+.overlay1 {
+  width: 60%;
+  position: absolute;
+  top: 30%;
+  left: 10%;
+  color: white;
+  z-index: 2;
+
+}
+
+.overlay1 h2 {
+  font-size: 3rem;
+  background: rgba(0, 0, 0, 0.925);
+  display: inline-block;
+  padding: 10px 20px;
+  /* margin-bottom: 15px; */
+  width: 53%;
+  font-weight: 700;
+}
+
+.overlay1 a {
+  width: 18%;
+  display: inline-block;
+  text-decoration: none;
+  background: red;
+  color: white;
+  padding: 12px 25px;
+  font-size: 1.1rem;
+  transition: all 0.3s ease;
+  display: block;
+
+}
+
+.overlay1 a:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 8px 15px rgba(0, 0, 0, 0.4);
+}
+
+/* Oklar */
+.nav-container {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 20px;
+  z-index: 10;
+}
+
+.nav-btn {
+  font-size: 2rem;
+  /* background: rgba(0,0,0,0.5); */
+  color: white;
+  border: none;
+  cursor: pointer;
+  padding: 10px 15px;
+  transition: all 0.3s;
+  margin-bottom: 51%;
+}
+
+.cards-section {
+  width: 100%;
+  height: 35em;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 30px;
+  margin-top: -100px;
+  /* Slider’ın içine taşıdık */
+  padding: 50px 10%;
+}
+
+.card {
+  position: relative;
+  flex: 1;
+  width: 170px;
+  height: 340px;
+  overflow: hidden;
+  /* border-radius: 10px; */
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.2);
+  transition: all 0.4s ease;
+}
+
+.card:hover {
+  transform: scale(1.1);
+}
+
+.card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+
+}
+
+.card-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.847);
+  color: white;
+  opacity: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+  transition: all 0.4s ease;
+}
+
+.card h3 {
+  width: 67%;
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+  text-align: left;
+  margin-right: 33%;
+}
+
+.card p {
+  width: 75%;
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+  text-align: left;
+  color: gray;
+  margin-right: 25%;
+}
+
+.card a {
+  width: 160px;
+  background: red;
+  color: white;
+  padding: 8px 20px;
+  font-size: 0.9rem;
+  text-decoration: none;
+  /* border-radius: 5px; */
+  transition: all 0.3s ease;
+  margin-bottom: 5%;
+  margin-right: 54%;
+}
+
+.card a:hover {
+  background: darkred;
+  transform: translateY(-3px);
+  box-shadow: 0px 6px 12px rgba(0, 0, 0, 0.4);
+}
+
+/* Hover efekti */
+.card:hover img {
+  transform: scale(1.1);
+}
+
+.card:hover .card-overlay {
+  opacity: 1;
+}
+
+.match-section1 {
+  font-family: Arial, sans-serif;
+  width: 100%;
+  min-height: 160vh;
+  background-color: #f5f5f5;
+  padding-top: 100px;
+}
+
+/* ÜST KISIM */
+.next-match-box {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  /* sayaç ve başlık aynı hizada */
+  text-align: left;
+  background: #fff;
+  border: 1.5px solid #c4c4c4;
+  border-radius: 8px;
+  max-width: 75%;
+  margin: 0 auto 1.5%;
+  padding: 30px 20px;
+}
+
+.next-match-text h4 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+#countdown {
+  font-size: 30px;
+  /* eski font size */
+  font-weight: bold;
+}
+
+.next-match-teams {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.next-match-teams .team {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.next-match-teams img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  margin-bottom: 5px;
+}
+
+.vs {
+  font-size: 20px;
+  font-weight: bold;
+  color: gray;
+  align-self: center;
+  /* VS tam ortada */
+  margin-bottom: 7%;
+}
+
+/* ALT KISIM */
+.match-banner {
+  width: 75%;
+  height: 45vh;
+  background: url("./img/pl.jpg") no-repeat center center/cover;
+  background-attachment: fixed;
+  margin: 0 auto;
+  border-radius: 5px;
+  position: relative;
+}
+
+.match-banner .overlay5 {
+  background: rgba(255, 215, 0, 0.85);
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 5px;
+}
+
+.banner-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 80%;
+  max-width: 1000px;
+  color: #000;
+}
+
+.team-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.team-info img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+}
+
+.i1,
+.i2 {
+  display: flex;
+  flex-direction: column;
+}
+
+.i2 p {
+  text-align: right;
+}
+
+.score-box {
+  text-align: center;
+}
+
+.score-box h2 {
+  font-size: 25px;
+  color: white;
+  margin: 0 auto;
+  /* tam ortada */
+  text-align: center;
+}
+
+.skor {
+  width: 80px;
+  height: 50px;
+  background-color: black;
+  border-radius: 5px;
+  margin: 0 auto 10px auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 7px;
+}
+
+.latest-matches {
+  width: 75%;
+  margin: 0 auto;
+  margin-top: 5%;
+}
+
+.match-box {
+  background: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 25px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  position: relative;
+  transition: transform 0.2s, box-shadow 0.2s;
+  cursor: pointer;
+  flex-wrap: wrap;
+  /* alt p yazısı içeride durabilsin */
+}
+
+.match-box:hover {
+  transform: scale(1.02);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.team1 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.team1 img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+.team1 .info1 {
+  display: flex;
+  flex-direction: column;
+  font-size: 14px;
+}
+
+.team1 .info1 span:first-child {
+  font-weight: bold;
+}
+
+.score-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  flex: 0 0 100px;
+}
+
+.score {
+  background: black;
+  color: white;
+  padding: 6px 14px;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.arrow {
+  font-size: 18px;
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+.match-extra {
+  flex-basis: 100%;
+  max-height: 0;
+  overflow: hidden;
+  text-align: center;
+  transition: max-height 0.5s ease, padding 0.5s ease;
+}
+
+.match-extra p {
+  margin: 0;
+  padding: 15px;
+  font-size: 14px;
+  background: #fafafa;
+  border-radius: 0 0 10px 10px;
+  border-top: 1px solid #ddd;
+}
+
+.match-box.active .match-extra {
+  max-height: 100px;
+  padding: 10px 0;
+}
+
+.match-box.active .arrow {
+  transform: rotate(180deg);
+}
+
+
+.hero7 {
+  position: relative;
+  height: 100vh;
+  background: url("./img/hero_bg_3.jpg") center/cover no-repeat fixed;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.overlay7 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: #f43723ec;
+  z-index: 1;
+}
+
+.content7 {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  color: #fff;
+  max-width: 1200px;
+  width: 100%;
+}
+
+.content7 h1 {
+  font-size: 3rem;
+  margin-bottom: 40px;
+}
+
+.carousel7 {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+}
+
+.carousel-track7 {
+  display: flex;
+  gap: 20px;
+  transition: transform 0.5s ease-in-out;
+}
+
+.card7 {
+  min-width: calc(100% / 3);
+  background: #fff;
+  color: #000;
+  border-radius: 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.card7:hover {
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.card7 img {
+  width: 100%;
+  display: block;
+  filter: brightness(70%);
+  /* Resimleri karartıyoruz */
+}
+
+.card7 .card-content7 {
+  padding: 20px;
+  background: #fff;
+  text-align: left;
+}
+
+.card7 .card-content7 h1 {
+  margin: 0 0 10px 0;
+  font-size: 1.5rem;
+  text-align: left;
+}
+
+.card7 .card-content7 p {
+  margin: 0 0 15px 0;
+  font-size: 1rem;
+  line-height: 1.4;
+  color: #333;
+}
+
+.card7 .card-content7 .date-line {
+  border-top: 2px solid red;
+  padding-top: 5px;
+  font-size: 0.8rem;
+  color: red;
+  text-align: left;
+}
+
+.watch-btn7 {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px 15px;
+  background-color: red;
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  border-radius: 5px;
+  transition: background 0.3s ease;
+}
+
+.watch-btn7:hover {
+  background-color: darkred;
+}
+
+.buttons7 {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.carousel-btn7 {
+  background: white;
+  border: none;
+  color: black;
+  padding: 10px 15px;
+  cursor: pointer;
+  font-size: 20px;
+  border-radius: 5px;
+  transition: background 0.3s, color 0.3s;
+}
+
+.carousel-btn7:disabled {
+  background: #ccc;
+  color: #666;
+  cursor: not-allowed;
+}
+
+.card7 {
+  position: relative;
+  min-width: calc(100% / 3);
+  background: #fff;
+  color: #000;
+  border-radius: 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.card7 img {
+  width: 100%;
+  display: block;
+  filter: brightness(70%);
+}
+
+.card-labels7 {
+  position: absolute;
+  top: 10px;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  padding: 0 10px;
+  z-index: 3;
+}
+
+.tournament7 {
+  background-color: red;
+  /* opak kırmızı */
+  color: white;
+  font-size: 0.9rem;
+  /* biraz büyüttük */
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-weight: 700;
+  opacity: 1;
+  /* tamamen görünür */
+}
+
+.like7 i {
+  color: red;
+  font-size: 1.2rem;
+  /* biraz büyütüldü */
+  opacity: 1;
+  /* tamamen görünür */
+  position: relative;
+  right: 2 0px;
+}
+
+.section8 {
+  max-width: 100%;
+  margin: auto;
+  min-height: 105vh;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: space-around;
+}
+
+.title8 {
+  text-align: center;
+  font-size: 35px;
+  margin-top: 40px;
+  font-weight: 600;
+}
+
+.news-container8 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin-bottom: 3%;
+}
+
+.card8 {
+  width: 370px;
+  height: 480px;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  transition: 0.3s;
+
+}
+
+.card8 img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.card8:hover img {
+  transform: scale(1.05);
+}
+
+.card-content8 {
+  padding: 15px;
+}
+
+.card-content8 h3 {
+  font-size: 18px;
+  margin-bottom: 5px;
+  color: #e63946;
+}
+
+.meta8 {
+  font-size: 14px;
+  color: #777;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.text8 {
+  font-size: 18px;
+  color: #333;
+}
+
+.read-more8 {
+  color: blue;
+  font-size: 14px;
+  cursor: pointer;
+  font-weight: 600;
+  display: inline-block;
+  margin-top: 5px;
+}
+
+.container1 {
+  background-color: #f8f8f8;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: 26px;
+}
+
+.huy {
+  text-align: center;
+  margin-top: 6px;
+}
+
+.huy h1 {
+  font-size: 38px;
+  margin: 0;
+  font-weight: 700;
+  color: #0a66ff;
+}
+
+.match-section {
+  display: flex;
+  gap: 20px;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex: 1;
+  padding: 10px;
+}
+
+.team-column {
+  width: 48%;
+  background: linear-gradient(120deg, #006400, #008000);
+  border-radius: 14px;
+  padding: 18px;
+  min-height: 750px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  position: relative;
+}
+
+.team-title {
+  text-align: center;
+  font-weight: 700;
+  font-size: 30px;
+  margin-bottom: 6px;
+  color: #fff;
+}
+
+.pitch {
+  position: relative;
+  flex: 1;
+  border-radius: 10px;
+  overflow: hidden;
+  background: linear-gradient(180deg, #3cb371, #2e8b57);
+  box-shadow: inset 0 0 8px rgba(0, 0, 0, 0.4);
+}
+
+/* Oyuncu kartları */
+.player {
+  position: absolute;
+  transform: translate(-50%, -50%) scale(0);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  background: rgba(0, 0, 0, 0.25);
+  padding: 6px;
+  border-radius: 8px;
+  cursor: grab;
+  transition: all 0.4s ease;
+}
+
+.player.dragging {
+  opacity: 0.6;
+  cursor: grabbing;
+}
+
+.player.show {
+  transform: translate(-50%, -50%) scale(1);
+}
+
+.player .avatar {
+  width: 62px;
+  height: 62px;
+  border-radius: 50%;
+  border: 2px solid #fff;
+  object-fit: cover;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.6);
+  transition: transform 0.2s;
+}
+
+.player:hover .avatar {
+  transform: scale(1.15);
+}
+
+.player .name {
+  font-size: 12px;
+  margin: 0;
+  font-weight: 700;
+  color: #fff;
+}
+
+.player .pos {
+  font-size: 10px;
+  color: #fff;
+  margin-top: -2px;
+}
+
+.rating-badge {
+  position: absolute;
+  top: -8px;
+  right: -10px;
+  background: linear-gradient(180deg, #ffd54f, #ffc107);
+  color: #000;
+  padding: 4px 6px;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+  transform: rotate(-6deg);
+}
+
+/* Favori oyuncu glow */
+.favorite {
+  box-shadow: 0 0 18px 6px gold;
+  border: 2px solid #ffd700;
+}
+
+/* Tooltip */
+.tooltip {
+  position: absolute;
+  background: rgba(0, 0, 0, 0.85);
+  color: #fff;
+  padding: 6px 8px;
+  border-radius: 6px;
+  font-size: 12px;
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.2s;
+  z-index: 999;
+}
+
+/* Yorum alanı */
+.feedback-panel {
+  margin-top: 6px;
+  display: flex;
+  gap: 12px;
+}
+
+.feedback-panel input {
+  flex: 1;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.feedback-panel button {
+  padding: 11px 16px;
+  border-radius: 10px;
+  border: 0;
+  background: #0a66ff;
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.posts {
+  margin-top: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: 220px;
+  overflow: auto;
+}
+
+.post {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 10px;
+  border-radius: 10px;
+  font-size: 14px;
+  position: relative;
+  transition: all 0.3s ease;
+  border: 2px solid rgb(185, 185, 185);
+}
+
+.post-time {
+  font-size: 11px;
+  color: #555;
+  margin-bottom: 4px;
+}
+
+.post .delete-btn {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background: none;
+  border: none;
+  color: red;
+  font-weight: 700;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+
+.footeron {
+  background: #111;
+  color: #aaa;
+  padding: 50px 20px;
+  min-height: 42em;
+}
+
+.containeron {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.rowon {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.footer-colon {
+  flex: 1 1 220px;
+  margin: 20px;
+}
+
+.footer-titleon {
+  font-size: 18px;
+  color: #fff;
+  margin-bottom: 15px;
+}
+
+.footer-liston li {
+  margin: 10px 0;
+  display: flex;
+  align-items: center;
+}
+
+.footer-liston a {
+  color: #aaa;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer-liston a:hover {
+  color: #fff;
+}
+
+/* News resimli liste */
+.img-liston img {
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+  margin-right: 10px;
+  border-radius: 5px;
+  transition: opacity 0.3s;
+}
+
+.img-liston img:hover {
+  opacity: 0.7;
+}
+
+.social-linkson a {
+  color: #aaa;
+  margin-right: 15px;
+  font-size: 20px;
+  transition: 0.3s;
+}
+
+.social-linkson a:hover {
+  color: #fff;
+}
+
+.video-previewon {
+  position: relative;
+  display: inline-block;
+}
+
+.video-previewon img {
+  width: 100%;
+  display: block;
+  transition: opacity 0.3s;
+}
+
+.video-previewon img:hover {
+  opacity: 0.7;
+}
+
+.play-btnon {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: red;
+  color: #fff;
+  border: none;
+  padding: 15px 20px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+.play-btnon:hover {
+  transform: translate(-50%, -50%) scale(1.1);
+}
+
+.subscribeon {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.subscribeon input {
+  padding: 10px;
+  flex: 1;
+  border: none;
+  border-radius: 5px;
+}
+
+.subscribeon button {
+  padding: 10px 20px;
+  border: none;
+  background: red;
+  color: #fff;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+.subscribeon button:hover {
+  background: darkred;
+}
+
+.desc-on {
+  margin-bottom: 10px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.footer-bottomon {
+  text-align: center;
+  margin-top: 20px;
+  color: #aaa;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.footer-bottomon:hover {
+  color: #fff;
+}
+
+/* Video modal */
+.video-modalon {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.8);
+}
+
+.video-contenton {
+  position: relative;
+  margin: 5% auto;
+  max-width: 800px;
+  width: 90%;
+}
+
+.video-contenton video {
+  width: 100%;
+  height: auto;
+}
+
+.close-btnon {
+  position: absolute;
+  top: -30px;
+  right: 0;
+  color: #fff;
+  font-size: 30px;
+  cursor: pointer;
+}
